@@ -34,6 +34,16 @@ st.set_page_config(
 # -----------------------------------------------------------------------------
 
 APP_TITLE = "the cost of multitasking"
+# Opening copy is intentionally editable here without touching navigation.
+PREAMBLE_PARAGRAPHS = [
+    "we're all already experts in time, simply because we experience its sequences and consequences. but knowing how to use it effectively is another matter.",
+    "almost 2,000 years ago, seneca observed that it's not that we have too little time, but that we waste much of it. and that was before notifications, multitasking, and 37 browser tabs.",
+    "we're essentially analog minds navigating an increasingly digital world, where the demands on our attention can outpace our ability to manage them. so perhaps the question isn't how to do more things at once, but how to be more deliberate about what we do, when, and why.",
+    "because being busy isn't necessarily the same as being effective.",
+]
+# Self-contained QR image: no new package or external QR service required at runtime.
+QR_CODE_BASE64 = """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"""
+
 APP_SUBTITLE = "why doing more at once often means finishing less"
 DATA_STATUS = "illustrative placeholder data - not research findings"
 DISCUSSION_TABLE = "audience_comments"
@@ -294,6 +304,9 @@ SECTIONS = [
 ]
 
 LIVE_SECTION_IDS = [section["id"] for section in SECTIONS if section["id"] != "sources"]
+PRESENTATION_PAGE_IDS = ["preamble", "follow_along", *LIVE_SECTION_IDS, "closing"]
+EXTRA_PAGE_LABELS = {"preamble": "preamble...", "follow_along": "scan to follow along", "closing": "closing"}
+
 
 SUMMARY_POINTS = [
     "reduce the avoidable switches.",
@@ -932,6 +945,13 @@ def inject_styles() -> None:
         opacity:1!important;
     }
     .block-container { max-width:1380px; padding-top:2.4rem; padding-bottom:3rem; }
+    .special-page { min-height:55vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+    .special-title { font-size:clamp(2.2rem,5vw,4.8rem); font-weight:800; line-height:1.12; margin:0 0 1.8rem; color:var(--ink); }
+    .preamble-copy { max-width:820px; text-align:left; font-size:clamp(1.03rem,1.6vw,1.35rem); line-height:1.65; }
+    .preamble-copy p { margin:0 0 1.1rem; }
+    .qr-image { width:min(390px,78vw); height:auto; padding:12px; background:#fff; border-radius:18px; }
+    .closing-page { background:#090D10; color:#fff; border-radius:12px; padding:2rem; }
+    .closing-page .special-title { color:#fff; margin:0; }
     .section-rule { border-top:1px solid var(--line); margin:.6rem 0 1.7rem; }
     .eyebrow { color:var(--switch); font-size:.78rem; font-weight:800; letter-spacing:.14em; }
     .display-title { color:var(--ink); font-size:5rem; line-height:.98;
@@ -1608,50 +1628,62 @@ def render_navigation(is_reference_page: bool, current_index: int = 0) -> None:
     previous_column, _, next_column = st.columns([1, 2.2, 1])
     if is_reference_page:
         with next_column:
-            st.button(
-                "return to takeaways",
-                type="primary",
-                on_click=go_to,
-                args=(LIVE_SECTION_IDS[-1],),
-                use_container_width=True,
-            )
+            st.button("return to takeaways", type="primary", on_click=go_to,
+                      args=(LIVE_SECTION_IDS[-1],), use_container_width=True)
         return
 
     with previous_column:
         if current_index > 0:
-            st.button(
-                "previous",
-                on_click=go_to,
-                args=(LIVE_SECTION_IDS[current_index - 1],),
-                use_container_width=True,
-            )
+            st.button("previous", on_click=go_to,
+                      args=(PRESENTATION_PAGE_IDS[current_index - 1],),
+                      use_container_width=True)
     with next_column:
-        has_next = current_index < len(LIVE_SECTION_IDS) - 1
-        next_id = LIVE_SECTION_IDS[current_index + 1] if has_next else LIVE_SECTION_IDS[0]
-        st.button(
-            "next" if has_next else "start again",
-            type="primary",
-            on_click=go_to,
-            args=(next_id,),
-            use_container_width=True,
-        )
+        has_next = current_index < len(PRESENTATION_PAGE_IDS) - 1
+        next_id = PRESENTATION_PAGE_IDS[current_index + 1] if has_next else PRESENTATION_PAGE_IDS[0]
+        st.button("next" if has_next else "start again", type="primary",
+                  on_click=go_to, args=(next_id,), use_container_width=True)
+
+
+def render_special_page(page_id: str) -> None:
+    if page_id == "preamble":
+        paragraphs = "".join(f"<p>{escape(p)}</p>" for p in PREAMBLE_PARAGRAPHS)
+        st.markdown(
+            f"<div class='special-page'><h1 class='special-title'>preamble...</h1>"
+            f"<div class='preamble-copy'>{paragraphs}</div></div>",
+            unsafe_allow_html=True)
+    elif page_id == "follow_along":
+        st.markdown(
+            "<div class='special-page'><h1 class='special-title'>scan to follow along</h1>"
+            f"<img class='qr-image' alt='QR code linking to the presentation' "
+            f"src='data:image/png;base64,{QR_CODE_BASE64}'></div>",
+            unsafe_allow_html=True)
+    elif page_id == "closing":
+        st.markdown(
+            "<div class='special-page closing-page'>"
+            "<h1 class='special-title'>that's all i have to say about that</h1></div>",
+            unsafe_allow_html=True)
 
 
 def render_presentation() -> None:
     current_id = st.session_state.active_section
-    section = section_by_id(current_id)
-    is_reference_page = current_id not in LIVE_SECTION_IDS
+    is_reference_page = current_id == "sources"
     if is_reference_page:
         st.markdown("<div class='progress-copy'>REFERENCE PAGE</div>", unsafe_allow_html=True)
+        current_index = 0
     else:
-        current_index = LIVE_SECTION_IDS.index(current_id)
-        st.markdown(
-            f"<div class='progress-copy'>SECTION {current_index + 1} OF {len(LIVE_SECTION_IDS)}</div>",
-            unsafe_allow_html=True,
-        )
-        st.progress((current_index + 1) / len(LIVE_SECTION_IDS))
-    render_navigation(is_reference_page, 0 if is_reference_page else current_index)
+        current_index = PRESENTATION_PAGE_IDS.index(current_id)
+        if current_id in LIVE_SECTION_IDS:
+            numbered_index = LIVE_SECTION_IDS.index(current_id)
+            st.markdown(
+                f"<div class='progress-copy'>SECTION {numbered_index + 1} OF {len(LIVE_SECTION_IDS)}</div>",
+                unsafe_allow_html=True)
+            st.progress((numbered_index + 1) / len(LIVE_SECTION_IDS))
+    render_navigation(is_reference_page, current_index)
     st.markdown("<div class='section-rule'></div>", unsafe_allow_html=True)
+    if current_id in EXTRA_PAGE_LABELS:
+        render_special_page(current_id)
+        return
+    section = section_by_id(current_id)
     st.markdown(f"<div class='eyebrow'>{escape(section['eyebrow'])}</div>", unsafe_allow_html=True)
     st.markdown(f"<h1 class='display-title'>{escape(section['title'])}</h1>", unsafe_allow_html=True)
     st.markdown(f"<div class='lead'>{render_citations(section['lead'])}</div>", unsafe_allow_html=True)
@@ -1659,8 +1691,7 @@ def render_presentation() -> None:
     with copy_column:
         st.markdown(
             f"<div class='body-copy'><p>{render_citations(section['paragraphs'][0])}</p></div>",
-            unsafe_allow_html=True,
-        )
+            unsafe_allow_html=True)
         st.info(section["callout"])
         with st.expander("more context", expanded=False):
             for paragraph in section["paragraphs"][1:]:
@@ -1896,8 +1927,8 @@ def render_ai_studio() -> None:
 
 inject_styles()
 
-section_ids = [section["id"] for section in SECTIONS]
-section_labels = {section["id"]: section["nav_label"] for section in SECTIONS}
+section_ids = ["preamble", "follow_along", *[section["id"] for section in SECTIONS if section["id"] != "sources"], "closing", "sources"]
+section_labels = {**{section["id"]: section["nav_label"] for section in SECTIONS}, **EXTRA_PAGE_LABELS}
 defaults = {
     "active_section": section_ids[0],
     "section_picker": section_ids[0],
