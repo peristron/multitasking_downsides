@@ -1660,7 +1660,7 @@ def render_special_page(page_id: str) -> None:
     elif page_id == "closing":
         st.markdown(
             "<div class='special-page closing-page'>"
-            "<h1 class='special-title'>that's all i have to say about that</h1></div>",
+            "<h1 class='special-title'>that's all i have to say about that. what say you?</h1></div>",
             unsafe_allow_html=True)
 
 
