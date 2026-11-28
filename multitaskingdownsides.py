@@ -36,9 +36,9 @@ st.set_page_config(
 APP_TITLE = "the cost of multitasking"
 # Opening copy is intentionally editable here without touching navigation.
 PREAMBLE_PARAGRAPHS = [
-    "we're all already experts in time, simply because we experience its sequences and consequences. but knowing how to use it effectively is another matter.",
-    "almost 2,000 years ago, seneca observed that it's not that we have too little time, but that we waste much of it. and that was before notifications, multitasking, and 37 browser tabs.",
-    "we're essentially analog minds navigating an increasingly digital world, where the demands on our attention can outpace our ability to manage them. so perhaps the question isn't how to do more things at once, but how to be more deliberate about what we do, when, and why.",
+    "we're all already eqaully experts in time (or all equally INexpert~), simply by virtue of how we experience its sequences and CONsequences. knowing how to use it effectively might be another matter tho.",
+    "almost 2,000 years ago, seneca observed that it's not that we have too little time, but that we waste much of it - and that was before notifications, multitasking, and 73 browser tabs open.",
+    "we're essentially analog minds navigating an increasingly digital world, where the demands on our attention can -and often do- outpace our ability to manage them. so perhaps the question isn't how to do more things at once, but how to be more deliberate about what we do, when, and why.",
     "because being busy isn't necessarily the same as being effective.",
 ]
 # Self-contained QR image: no new package or external QR service required at runtime.
