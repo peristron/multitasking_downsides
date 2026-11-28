@@ -1653,7 +1653,7 @@ def render_special_page(page_id: str) -> None:
             unsafe_allow_html=True)
     elif page_id == "follow_along":
         st.markdown(
-            "<div class='special-page'><h1 class='special-title'>scan to follow along</h1>"
+            "<div class='special-page'><h1 class='special-title'>scan to follow along if you want to</h1>"
             f"<img class='qr-image' alt='QR code linking to the presentation' "
             f"src='data:image/png;base64,{QR_CODE_BASE64}'></div>",
             unsafe_allow_html=True)
