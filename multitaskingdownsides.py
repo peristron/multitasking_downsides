@@ -247,14 +247,14 @@ SECTIONS = [
         "citations": [2],
     },
     {
-        "id": "momentum", "nav_label": "5. momentum & direction", "eyebrow": "a process analogy",
-        "title": "every detour makes the route longer.",
-        "lead": "the destination stays the same. the path becomes less direct.",
+        "id": "momentum", "nav_label": "5. momentum & direction", "eyebrow": "a physics metaphor",
+        "title": "momentum, direction, and the return.",
+        "lead": "the wall shows the delay. physics gives us another angle.",
         "paragraphs": [
-            "lean / six sigma offers a useful analogy: unnecessary transport doesn't add value to the output.",
-            "switching attention is not literal manufacturing transport. the comparison helps make reorientation visible.",
+            "picture a loaded cart heading toward a loading bay. a straight route keeps its momentum directed toward the destination. every detour requires changing direction, and potentially slowing and accelerating again. attention isn't governed by these same physical laws, but the analogy is useful: interruptions redirect our effort, and returning to the original task requires reorientation.",
+            "lean / six sigma connection: unnecessary movement consumes resources without adding value. whether we're moving materials or redirecting attention, the question is whether the detour contributes to the intended outcome.",
         ],
-        "callout_type": "info", "callout": "which detours in your day are genuinely necessary?",
+        "callout_type": "info", "callout": "staying busy isn't the same as maintaining momentum toward a goal.",
         "citations": [],
     },
     {
@@ -828,7 +828,7 @@ def momentum_paths():
         zorder=5,
     )
     figure.suptitle(
-        "a process lens: detours change the route",
+        "a physics lens: changing direction takes impulse",
         x=0.06,
         ha="left",
         fontsize=18,
@@ -838,7 +838,7 @@ def momentum_paths():
     figure.text(
         0.06,
         0.02,
-        "a route metaphor for attention, not a measured model of cognition.",
+        "in physics, impulse changes momentum. here, it is a metaphor for redirecting attention, not a measurement of cognition.",
         color=PALETTE["muted"],
         fontsize=9,
     )
@@ -1544,7 +1544,6 @@ def render_visual(section_id: str) -> None:
             unsafe_allow_html=True,
         )
     elif section_id == "momentum":
-        st.caption("lean / six sigma analogy: a longer route adds movement without changing the output.")
         physics_figure = momentum_paths()
         st.pyplot(physics_figure, use_container_width=True)
         plt.close(physics_figure)
