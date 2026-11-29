@@ -254,7 +254,7 @@ SECTIONS = [
             "picture a loaded cart heading toward a loading bay. a straight route keeps its momentum directed toward the destination. every detour requires changing direction, and potentially slowing and accelerating again. attention isn't governed by these same physical laws, but the analogy is useful: interruptions redirect our effort, and returning to the original task requires reorientation.",
             "and there's a lean / six sigma connection: unnecessary movement consumes resources without adding value. whether we're moving materials or redirecting attention, the question is whether the detour contributes to the intended outcome.",
         ],
-        "callout_type": "info", "callout": "staying busy isn't the same as maintaining momentum toward a goal.",
+        "callout_type": "info", "callout": "staying busy isn't the same as maintaining momentum toward a goal. sometimes, all that activity has the opposite effect and is precisely what's slowing us down~",
         "citations": [],
     },
     {
