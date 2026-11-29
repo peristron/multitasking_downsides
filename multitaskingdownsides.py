@@ -210,7 +210,7 @@ SECTIONS = [
             "what happened? the work didn't get easier; the switching just got quieter. fewer incoming demands protected your...continuity. {cite:2}",
             "for work that needs more thought, multitasking usually means switching between tasks, not doing them simultaneously. {cite:1}",
         ],
-        "callout_type": "info", "callout": "the goal isn't silence all day. it's fewer avoidable restarts.",
+        "callout_type": "info", "callout": "the goal isn't silence all day (would be nice~). it's fewer avoidable restarts.",
         "citations": [1, 2],
     },
     {
