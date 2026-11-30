@@ -264,7 +264,7 @@ SECTIONS = [
         "title": "make focus easier to choose.",
         "lead": "protect one meaningful block. decide what finished looks like. agree on what's urgent.",
         "paragraphs": [
-            "try outlook calendar's add focus time option, where available. leave a return cue before switching tasks. {cite:4}",
+            "try outlook calendar's 'add focus time' option. leave a return cue for yourself before switching tasks. {cite:4}",
             "urgency is contextual: the same request can matter differently to different people. use the four quadrants to discuss priorities, not dictate them.",
         ],
         "callout_type": "info", "callout": "one experiment this week: protect one focus block, then review what finished.",
