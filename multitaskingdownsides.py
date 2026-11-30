@@ -284,7 +284,7 @@ SECTIONS = [
     {
         "id": "takeaways", "nav_label": "8. takeaways", "eyebrow": "protect your focus",
         "title": "protect attention where it matters most.",
-        "lead": "reduce the avoidable switches. protect one meaningful block. agree on what urgent means.",
+        "lead": "reduce the avoidable switches. protect one meaningful block. decide what urgent means.",
         "paragraphs": [
             "before this week ends, schedule one focus block. then review what you actually finished.",
             "consider a 15-minute friday reflection: capture one or two meaningful outcomes for yourself, not for monitoring or tracking work.",
@@ -313,7 +313,7 @@ EXTRA_PAGE_LABELS = {"preamble": "preamble...", "follow_along": "scan to follow 
 SUMMARY_POINTS = [
     "reduce the avoidable switches.",
     "protect one meaningful block.",
-    "agree on what urgent means.",
+    "decide what urgent really means.",
 ]
 
 # All values below are illustrative placeholders.
