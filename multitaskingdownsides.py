@@ -276,7 +276,7 @@ SECTIONS = [
         "lead": "choose your own assumptions and see how small restart costs might add up.",
         "paragraphs": [
             "how many switches could you avoid? what restart cost feels conservative?",
-            "the arithmetic is transparent. the estimate is a scenario, not a productivity promise. {cite:1}",
+            "a calculation; an illustration of possible time savings, not a guarantee~. {cite:1}",
         ],
         "callout_type": "info", "callout": "what would you do with the time you reclaimed?",
         "citations": [1, 3, 5],
