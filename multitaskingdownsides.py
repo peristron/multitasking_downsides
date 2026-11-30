@@ -233,7 +233,7 @@ SECTIONS = [
             "returning means rereading, reconstructing context, and/or finding your place again.",
             "a short return note can help you resume after an interruption. {cite:4}",
         ],
-        "callout_type": "info", "callout": "the recovery curve is conceptual, not a measured timeline.",
+        "callout_type": "info", "callout": "the recovery curve is conceptual, not a measured timeline - but we've probably all felt it : ).",
         "citations": [3, 4],
     },
     {
