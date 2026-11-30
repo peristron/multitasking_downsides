@@ -1693,7 +1693,7 @@ def render_presentation() -> None:
             f"<div class='body-copy'><p>{render_citations(section['paragraphs'][0])}</p></div>",
             unsafe_allow_html=True)
         st.info(section["callout"])
-        with st.expander("more context", expanded=False):
+        with st.expander("some more context", expanded=False):
             for paragraph in section["paragraphs"][1:]:
                 st.markdown(render_citations(paragraph), unsafe_allow_html=True)
     with visual_column:
