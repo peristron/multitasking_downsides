@@ -209,6 +209,7 @@ SECTIONS = [
         "paragraphs": [
             "what happened? the work didn't get easier; the switching just got quieter. fewer incoming demands protected your...continuity. {cite:2}",
             "for work that needs more thought, multitasking usually means switching between tasks, not doing them simultaneously. {cite:1}",
+            "also: trivia - the term 'multitasking' was coined in the 1960s as a purely technical term in an ibm report and really gained traction for human systems in the 90s",
         ],
         "callout_type": "info", "callout": "the goal isn't silence all day (would be nice~). it's fewer avoidable restarts.",
         "citations": [1, 2],
