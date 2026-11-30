@@ -262,7 +262,7 @@ SECTIONS = [
     {
         "id": "different", "nav_label": "6. doing it differently", "eyebrow": "a practical reset",
         "title": "make focus easier to choose.",
-        "lead": "protect one meaningful block. decide what finished looks like. agree on what's urgent.",
+        "lead": "protect one meaningful block (guard it jealously : ). decide what 'finished' looks like. decide what's urgent.",
         "paragraphs": [
             "try outlook calendar's 'add focus time' option. leave a return cue for yourself before switching tasks. {cite:4}",
             "urgency is contextual: the same request can matter differently to different people. use the four quadrants to discuss priorities, not dictate them.",
