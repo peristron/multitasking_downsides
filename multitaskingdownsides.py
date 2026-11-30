@@ -250,7 +250,7 @@ SECTIONS = [
     {
         "id": "momentum", "nav_label": "5. momentum & direction", "eyebrow": "a physics metaphor",
         "title": "momentum, direction, and the return.",
-        "lead": "the wall shows the delay. physics gives us another angle.",
+        "lead": "the wall shows how interruptions slow progress. now let's look at how changing direction can make the journey longer.",
         "paragraphs": [
             "picture a loaded cart heading toward a loading bay. a straight route keeps its momentum directed toward the destination. every detour requires changing direction, and potentially slowing and accelerating again. attention isn't governed by these same physical laws, but the analogy is useful: interruptions redirect our effort, and returning to the original task requires reorientation.",
             "and there's a lean / six sigma connection: unnecessary movement consumes resources without adding value. whether we're moving materials or redirecting attention, the question is whether the detour contributes to the intended outcome.",
