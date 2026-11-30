@@ -220,7 +220,7 @@ SECTIONS = [
         "lead": "report. message. report again. each handoff changes the goal and the rules. {cite:1}",
         "paragraphs": [
             "a single switch may feel small. repeated switches add friction and can increase errors. {cite:1}",
-            "the chart illustrates accumulation; its values are examples, not measured results.",
+            "the chart illustrates accumulation; its values are just examples, not measured results.",
         ],
         "callout_type": "info", "callout": "small handoffs can add up. the exact cost varies by task and person.",
         "citations": [1],
