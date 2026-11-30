@@ -232,7 +232,7 @@ SECTIONS = [
         "lead": "some attention stays with the task you just left. {cite:3}",
         "paragraphs": [
             "returning means rereading, reconstructing context, and/or finding your place again.",
-            "a short return note can help you resume after an interruption. {cite:4}",
+            "a short return note can help you resume after an interruption; before switching tasks, jot down where you left off and what you need to do next. it can make returning easier (an aside on the benefits of hand-written journaling, but not time for that here/now) {cite:4}",
         ],
         "callout_type": "info", "callout": "the recovery curve is conceptual, not a measured timeline - but we've probably all felt it : ).",
         "citations": [3, 4],
