@@ -217,7 +217,7 @@ SECTIONS = [
     {
         "id": "brain", "nav_label": "2. what your brain does", "eyebrow": "the mechanism",
         "title": "every switch demands a little reload.",
-        "lead": "report. message. report again. each handoff changes the goal and the rules. {cite:1}",
+        "lead": "you're working on a report. a message interrupts you. when you return to the report, you need to remember where you left off and what you were thinking. {cite:1}",
         "paragraphs": [
             "a single switch may feel small. repeated switches add friction and can increase errors. {cite:1}",
             "the chart illustrates accumulation; its values are just examples, not measured results.",
